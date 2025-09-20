@@ -1,0 +1,11 @@
+.header{
+    border: 1px solid #eee;
+}
+
+.nav{
+    display:flex;
+}
+
+.link{
+    padding: 20px;
+}

@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "next/image"; //이미지를 최적화하는 컴포넌트입니다 자동최적화 지연로딩 등
 
 export default function Home() {
   return (
